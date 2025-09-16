@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESSTIC Inventaire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- For PDF Export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+    <!-- For CSV/XLSX Export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <style>
+    body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f3f4f6;
+        color: #1f2937;
+    }
+
+    /* Custom scrollbar for a more modern look */
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+        background: #e5e7eb;
+    }
+    ::-webkit-scrollbar-thumb {
+        background: #9ca3af;
+        border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        background: #6b7280;
+    }
+
+    .fade-in {
+        animation: fadeInAnimation ease 0.4s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+            transform: translateY(8px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+         }
+    }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.19.0",
+    "vite": "https://aistudiocdn.com/vite@^7.1.5",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.0.2",
+    "@nestjs/swagger": "https://aistudiocdn.com/@nestjs/swagger@^11.2.0",
+    "winston": "https://aistudiocdn.com/winston@^3.17.0",
+    "class-validator": "https://aistudiocdn.com/class-validator@^0.14.2",
+    "src/": "https://aistudiocdn.com/src@^1.1.2/",
+    "class-transformer": "https://aistudiocdn.com/class-transformer@^0.5.1",
+    "passport-jwt": "https://aistudiocdn.com/passport-jwt@^4.0.1",
+    "helmet": "https://aistudiocdn.com/helmet@^8.1.0",
+    "@nestjs/terminus": "https://aistudiocdn.com/@nestjs/terminus@^11.0.0",
+    "@nestjs/typeorm": "https://aistudiocdn.com/@nestjs/typeorm@^11.0.0",
+    "typeorm": "https://aistudiocdn.com/typeorm@^0.3.26",
+    "@nestjs/config": "https://aistudiocdn.com/@nestjs/config@^4.0.2",
+    "@nestjs/common": "https://aistudiocdn.com/@nestjs/common@^11.1.6",
+    "@nestjs/core": "https://aistudiocdn.com/@nestjs/core@^11.1.6",
+    "nest-winston": "https://aistudiocdn.com/nest-winston@^1.10.2",
+    "bcrypt": "https://aistudiocdn.com/bcrypt@^6.0.0",
+    "@nestjs/passport": "https://aistudiocdn.com/@nestjs/passport@^11.0.5",
+    "@nestjs/jwt": "https://aistudiocdn.com/@nestjs/jwt@^11.0.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

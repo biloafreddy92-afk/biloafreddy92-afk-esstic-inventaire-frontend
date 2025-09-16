@@ -1,0 +1,6 @@
+{
+  "name": "ESSTIC Inventaire",
+  "description": "Application de comptabilité matière pour ESSTIC, permettant la gestion des stocks par service.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
